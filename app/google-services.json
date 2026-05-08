@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "179893925583",
+    "project_id": "eduguide-254",
+    "storage_bucket": "eduguide-254.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:179893925583:android:868f982a7b47c284e5e9ba",
+        "android_client_info": {
+          "package_name": "com.jeff.eduguide"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPaforbUyyiiwpZDjHdhsqdNNxLLT8hh4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
